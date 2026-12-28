@@ -237,7 +237,7 @@ AFRAME.registerComponent("champion-reveal", {
       this.el.setAttribute("visible", false);
     }.bind(this), 750);
     audioFrame.src =
-      "https://www.youtube-nocookie.com/embed/B_HSa1dEL9s?autoplay=1&controls=1&playsinline=1";
+      "https://www.youtube-nocookie.com/embed/w3xcybdis1k?start=165&autoplay=1&controls=1&playsinline=1";
     player.style.display = "block";
     this.launchConfetti();
   },
