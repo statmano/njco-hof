@@ -209,7 +209,7 @@ AFRAME.registerComponent("champion-reveal", {
       dur: 1800,
       easing: "easeInOutCubic",
     });
-    spotlight.setAttribute("light", "intensity", 2.5);
+    spotlight.setAttribute("light", "intensity", 1.67);
 
     button.classList.remove("induction-target");
     this.el.setAttribute("animation__vanish", {
